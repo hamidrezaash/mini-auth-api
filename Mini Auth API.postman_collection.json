@@ -1,0 +1,139 @@
+{
+  "info": {
+    "_postman_id": "cf294787-2a28-4cf5-aaab-d52a2d977ca4",
+    "name": "Mini Auth API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "43074149"
+  },
+  "item": [
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "username",
+              "value": "ali",
+              "type": "text",
+              "uuid": "776f725b-406d-404c-b91a-4d678242158b"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "a4ce65b8-611e-4fb2-a9ce-a9a6b745d22a"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/app/register/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "app",
+            "register",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "username",
+              "value": "ali",
+              "type": "text",
+              "uuid": "3571fb42-de97-496f-a053-ff8be189748d"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "46b1b288-8488-40b9-8fe0-86ee88bce93f"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/app/login/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "app",
+            "login",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Profile",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZXhwIjoxNzgxNzIxMzYwfQ.7fTTw0f8gELTeEMgQ3hUhd9sVuHNzbFfYYsjiWjBjhQ",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "username",
+              "value": "ali",
+              "type": "text",
+              "uuid": "776f725b-406d-404c-b91a-4d678242158b"
+            },
+            {
+              "key": "password",
+              "value": "123456",
+              "type": "text",
+              "uuid": "a4ce65b8-611e-4fb2-a9ce-a9a6b745d22a"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/app/profile/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "app",
+            "profile",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
